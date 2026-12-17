@@ -1,0 +1,5 @@
+Method,Minimum Eigenvalue Across Tests,Positive Semi-Definite
+SCM,-9.632885286442635e-15,True
+Diagonal Loading,0.8555887749292799,True
+Shrinkage,1.6622887115063354,True
+Proposed Hybrid,2.4771367878087607,True

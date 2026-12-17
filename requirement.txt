@@ -1,0 +1,9 @@
+
+numpy
+pandas
+matplotlib
+scipy
+seaborn
+scikit-learn
+jupyter
+ipykernel

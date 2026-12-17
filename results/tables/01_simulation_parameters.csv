@@ -1,0 +1,11 @@
+Parameter,Value
+Number of Antenna Elements,8.0
+Target Direction (Degrees),10.0
+Jammer Direction (Degrees),40.0
+Number of Jammers,1.0
+Number of Snapshots,100.0
+Target Power,1.0
+Jammer Power,10.0
+Noise Power,1.0
+Wavelength,1.0
+Antenna Spacing,0.5
